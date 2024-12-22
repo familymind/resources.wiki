@@ -5,7 +5,7 @@ In this wiki, we are going to list interesting resources for building faster and
 #### Llama and open-source models:
 
 * Fastest Inference [SambaNova Fast inference](https://cloud.sambanova.ai/apis)
-* Second Fastest Inference [Together AI](https://api.together.ai/)
+* Second-Fastest Inference [Together AI](https://api.together.ai/)
 * Cheapest provider [DeepInfra](https://deepinfra.com/)
 
 ### Tools and libraries:
@@ -14,3 +14,4 @@ In this wiki, we are going to list interesting resources for building faster and
 
 * [Instructor](https://github.com/instructor-ai/instructor) is focused on one thing, getting structured LLM output efficiently and reliably.
 * Use Pydantic classes for better data validation. Pro Tip: Errors thrown from Pydantic validations are used in the retry mechanism of Instructor, though if you want more control, define your own custom error message or class.
+* Use `response_format` method, if you are using OpenAI — _only supported starting from gpt-4o and later versions_-
