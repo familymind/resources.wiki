@@ -13,3 +13,4 @@ In this wiki, we are going to list interesting resources for building faster and
 #### How to get structured output from LLM:
 
 * [Instructor](https://github.com/instructor-ai/instructor) is focused on one thing, getting structured LLM output efficiently and reliably.
+* Use Pydantic classes for better data validation. Pro Tip: Errors thrown from Pydantic validations are used in the retry mechanism of Instructor, though if you want more control, define your own custom error message or class.
