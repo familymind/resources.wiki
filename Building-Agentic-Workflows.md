@@ -25,5 +25,5 @@ PydanticAI is a Python Agent Framework designed to make it less painful to build
 
 Highlights:
 
-* Dependency Injection System: you could easily embed dependencies into your system prompts that will be injected at runtime to provide more context and one more layer of validation.
+* Dependency Injection System: you could easily embed dependencies into your system prompts that will be injected at runtime to provide more context and one more layer of validation. Example: ``` agent.run(user_prompt="What is my order status?", deps=customer) ```
 * Structured Responses: Harnesses the power of [Pydantic](https://docs.pydantic.dev/latest/) to [validate and structure](https://ai.pydantic.dev/results/#structured-result-validation) model outputs, ensuring responses are consistent across runs.
