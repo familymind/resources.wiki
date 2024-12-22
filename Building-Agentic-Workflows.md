@@ -5,6 +5,7 @@ In this wiki, we are going to list interesting resources for building faster and
 #### Llama and open-source models:
 
 * Fastest Inference [SambaNova Fast inference](https://cloud.sambanova.ai/apis)
+* Fast AI Inference with competitive pricing [groq](https://console.groq.com/settings/billing)
 * Second-Fastest Inference [Together AI](https://api.together.ai/)
 * Cheapest provider [DeepInfra](https://deepinfra.com/)
 
